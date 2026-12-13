@@ -24,21 +24,21 @@
 }
 
 @font-face {
-  font-family: "Roboto";
-  src: url("/assets/fonts/Roboto/Roboto-VariableFont_wdth,wght.ttf");
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("/assets/fonts/Atkinson_Hyperlegible_Next/AtkinsonHyperlegibleNext-VariableFont_wght.ttf")
+    format("truetype");
   font-display: swap;
   font-style: normal;
-  font-weight: 100 900;
-  font-stretch: 75% 100%;
+  font-weight: 200 800;
 }
 
 @font-face {
-  font-family: "Roboto";
-  src: url("/assets/fonts/Roboto/Roboto-Italic-VariableFont_wdth,wght.ttf");
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("/assets/fonts/Atkinson_Hyperlegible_Next/AtkinsonHyperlegibleNext-Italic-VariableFont_wght.ttf")
+    format("truetype");
   font-display: swap;
   font-style: italic;
-  font-weight: 100 900;
-  font-stretch: 75% 100%;
+  font-weight: 200 800;
 }
 
 @font-face {
@@ -58,7 +58,7 @@
 }
 
 :root {
-  --font-general: "Roboto", sans-serif;
+  --font-general: "Atkinson Hyperlegible Next", sans-serif;
   --font-writing: "Newsreader", serif;
   --font-monospace: "Ubuntu Mono", ui-monospace, monospace;
   --color-fg: white;
